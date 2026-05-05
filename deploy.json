@@ -1,0 +1,6 @@
+{
+  "$schema": "https://deno.land/x/deploy/config-schema.v1.json",
+  "project": "frigo-off-proxy",
+  "entrypoint": "main.ts",
+  "exclude": []
+}
